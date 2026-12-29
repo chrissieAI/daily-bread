@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "20261110e",
+    "version": "20261110i",
     "keying": "Lectionary Gospel citation as stored in readings.json",
-    "note": "Approved first batch for Daily Bread. Father entries flagged as not recommended in the review are omitted."
+    "note": "Approved first and second batches for Daily Bread. The second batch covers Gospels from 2027-01-11 through 2027-02-20 that had no entry. Father entries flagged as not recommended in the review are omitted. Father excerpts are verbatim from the cited public-domain sources; context notes are drawn from the cited 1913 Catholic Encyclopedia articles."
   },
   "notes": {
     "Luke 17:11-19": {
@@ -1324,6 +1324,914 @@
         "source_edition": "NPNF first series, vol. 10, public domain (New Advent text)",
         "historic_writings_id": null,
         "historic_writings_note": "This is a homily on the Matthean parallel, not on Mark’s wording. Historic Writings includes Tertullian, On Baptism, and Cyril of Jerusalem’s Mystagogical Catecheses, which treat Christian baptism rather than this Gospel scene; they are not used as the excerpt. The specific Chrysostom work is not in the library."
+      }
+    },
+    "Mark 1:14-20": {
+      "context": {
+        "text": "This lection begins after John is put in prison, when Jesus comes into Galilee. The 1913 Catholic Encyclopedia describes Galilee as the native land of Jesus, “where He began His ministry and performed many of His works, and whence He drew His Apostles.” The call of the first disciples is set by the Sea of Galilee. The Encyclopedia’s article on the Sea of Tiberias notes that “fishing was an important industry” on the lake, and that in the days of Christ “nine, perhaps ten, cities encircled the lake.” The 1913 CE article “Capharnaum” says Jesus “chose there his first disciples, Peter, Andrew, James, John, Matthew.”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Galilee”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Galilee"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Sea of Tiberias”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Sea_of_Tiberias"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Capharnaum”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Capharnaum"
+          }
+        ],
+        "links": [
+          {
+            "kind": "archaeology",
+            "id": "capernaum-house-peter",
+            "title": "Capernaum “House of Peter”",
+            "path": "archaeology/#disc-capernaum-house-peter"
+          }
+        ]
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 1:16-20",
+        "excerpt": "Now fishers and unlettered men are sent to preach, that the faith of believers might be thought to lie in the power of God, not in eloquence or in learning.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 1:21-28": {
+      "context": {
+        "text": "The scene is the synagogue at Capernaum on the sabbath. The 1913 CE identifies Capernaum with Tell-Houm on the north bank of the Lake of Tiberias, where “there are splendid ruins… chiefly of a magnificent synagogue seventy-two feet long and fifty-four feet wide,” while recording that some archaeologists then placed the site nearby at Khan-Minieh or Aïn-Tabigah. The Encyclopedia’s article on the synagogue says that “even by the time of Christ, the exposition of Scripture was part of the synagogal liturgy,” and that any of the brethren might be called on to give the “word of exhortation.”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Capharnaum”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Capharnaum"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Synagogue”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Synagogue"
+          }
+        ],
+        "links": [
+          {
+            "kind": "archaeology",
+            "id": "capernaum-house-peter",
+            "title": "Capernaum “House of Peter”",
+            "path": "archaeology/#disc-capernaum-house-peter"
+          },
+          {
+            "kind": "archaeology",
+            "id": "magdala-stone",
+            "title": "Magdala stone",
+            "path": "archaeology/#disc-magdala-stone"
+          }
+        ]
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 1:21-22",
+        "excerpt": "The Scribes themselves taught the people what was written in Moses and the Prophets; but Jesus as the God and Lord of Moses, himself, by the freedom of His own will, either added those things which appeared wanting in the Law, or altered things as He preached to the people; as we read in Matthew, “It was said to them of old time, but I say unto you.”",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 1:29-39": {
+      "context": {
+        "text": "From the synagogue the lection moves to the house of Simon and Andrew, still in Capernaum, and then out to the neighbouring towns and the synagogues of Galilee. The 1913 CE says that Jesus, “when repelled by the Nazarenes, made it His new abode,” and lists the cure of “Peter’s mother-in-law” among the works done there. The app’s Capernaum House of Peter find is linked below. The Encyclopedia notes that Our Lord taught in the synagogues of Capharnaum.",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Capharnaum”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Capharnaum"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Synagogue”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Synagogue"
+          }
+        ],
+        "links": [
+          {
+            "kind": "archaeology",
+            "id": "capernaum-house-peter",
+            "title": "Capernaum “House of Peter”",
+            "path": "archaeology/#disc-capernaum-house-peter"
+          }
+        ]
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 1:31",
+        "excerpt": "The health which is conferred at the command of the Lord, returns at once entire, accompanied with such strength that she is able to minister to those of whose help she had before stood in need.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 1:40-45": {
+      "context": {
+        "text": "The 1913 CE article “Leprosy” explains the Mosaic regulations behind the command to show oneself to the priest: “All decisions in this matter pertained to the priest, before whom should appear personally both those who were suspected of leprosy and those who claimed to be healed.” A person judged leprous had to “dwell alone without the camp” (or the city), and “the reinstatement in the community was solemnly made according to an elaborate ritual given in Lev., xiv.”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Leprosy”, on the Mosaic inspection and isolation of the leper (Lev. 13–14)",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Leprosy"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 1:40-45",
+        "excerpt": "Moreover, he doubted of the will of the Lord, not as disbelieving His compassion, but, as conscious of his own filth, he did not presume.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 2:1-12": {
+      "context": {
+        "text": "Jesus is again in Capernaum, teaching in a house so crowded that there is no room even at the door. For the 1913 CE’s account of Capernaum (Tell-Houm, with the minority proposals of Khan-Minieh and Aïn-Tabigah), see the note on Mark 1:21-28. The scribes, who object here, were, the Encyclopedia says, “the professional interpreters of the Law in the Jewish synagogues.”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Capharnaum”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Capharnaum"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Scribes”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Scribes"
+          }
+        ],
+        "links": [
+          {
+            "kind": "archaeology",
+            "id": "capernaum-house-peter",
+            "title": "Capernaum “House of Peter”",
+            "path": "archaeology/#disc-capernaum-house-peter"
+          }
+        ]
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 2:1-12",
+        "excerpt": "It may indeed be seen how much each person’s own faith weighs with God, when that of another had such influence that the whole man at once rose up, healed body and soul, and by one man’s merit, another should have his sins forgiven him.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 2:13-17": {
+      "context": {
+        "text": "Jesus goes out again by the sea and calls Levi from the receipt of custom. The 1913 CE article “Publican” explains that a publican was “a member or employee of the Roman financial companies who farmed the taxes,” and that “those of the Jews who found it profitable thus to serve the foreign rulers were objects of execration to their countrymen.” It adds that one of the reproaches cast at Jesus by “the self-righteous Scribes and Pharisees” was “His friendship for, and association with publicans and sinners,” and that He chose “Levi or Matthew the Publican” as one of the Twelve. The same article “Capharnaum” lists Matthew among the first disciples chosen there.",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Publican”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Publican"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Capharnaum”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Capharnaum"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “St. Matthew”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/St._Matthew"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 2:13-17",
+        "excerpt": "So also the same person is called Levi and Matthew; but Luke and Mark, on account of their reverence and the honour of the Evangelist, are unwilling to put the common name, while Matthew is a just accuser of himself, and calls himself Matthew and publican.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "John 1:35-42": {
+      "context": {
+        "text": "The setting is the Jordan ministry of John the Baptist, the day after the questioning recorded in John 1:19-28. As in the existing note on that passage, the 1913 CE says of the place named in John 1:28: “As to Bethania, the reading Bethabara, first given by Origen, should be discarded,” and “at any rate, the site in question must be looked for ‘beyond the Jordan.’” Andrew and Simon, who come to Jesus here, were from Bethsaida (John 1:44); whether there were one or two towns of that name “has been a much debated question,” and the CE says “the negative view seems to be gaining ground.”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “St. John the Baptist”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/St._John_the_Baptist"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Bethany Beyond the Jordan”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Bethany_Beyond_the_Jordan"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Bethsaida”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Bethsaida"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. John Chrysostom",
+        "work": "Homilies on the Gospel of John, Homily 18, on John 1:35-37",
+        "excerpt": "Why then does not John take his disciples apart, and converse with them on these matters, and so deliver them over to Christ, instead of saying publicly to them in common with all the people, ‘Behold the Lamb of God?’? That it may not seem to be a matter of arrangement; for had they gone away from him to Christ after having been privately admonished by him, and as though to do him a favor, they would perhaps soon have started away again; but now, having taken upon them the following Him, from teaching which had been general, they afterwards remained His firm disciples, as not having followed Him in order to gratify the teacher, but as looking purely to their own advantage.",
+        "source_url": "https://www.newadvent.org/fathers/240118.htm",
+        "source_edition": "NPNF first series, vol. 14, public domain (New Advent text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Chrysostom’s Homilies on John are not in Historic Writings."
+      }
+    },
+    "Mark 2:18-22": {
+      "context": {
+        "text": "The question put to Jesus concerns fasting. The 1913 CE article “Fast” notes that fasting “in the strict acceptation of the term” denotes abstinence from food, and treats it as an act of temperance. The Pharisees, the Encyclopedia’s article on them says, were devoted “to the Law, and to the manifold observances which their numerous traditions had engrafted upon it.”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Fast”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Fast"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Pharisees”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Pharisees"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 2:18-22",
+        "excerpt": "But John did not drink wine and strong drink, because he who has no power by nature, obtains more merit by abstinence. But why should the Lord, to whom it naturally belonged to forgive sins, shun those whom he could make more pure, than those who fast?",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 2:23-28": {
+      "context": {
+        "text": "The dispute is about the sabbath. The 1913 CE article “Sabbath” describes it as “the seventh day of the week among the Hebrews,” a day of rest “sanctified to the Lord,” on which “all work was forbidden,” including reaping (Ex. 34:21). It adds that the sabbath “was also intended as a day of rest and relaxation, particularly for the slaves.”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Sabbath”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Sabbath"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 2:23-28",
+        "excerpt": "There is, however, no discrepancy, for both were there, when David came to ask for bread, and received it: that is to say, Abimelech, the High Priest, and Abiathar his son; but Abimelech having been slain by Saul, Abiathar fled to David, and became the companion of all his exile afterwards.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 3:1-6": {
+      "context": {
+        "text": "The scene is again a synagogue on the sabbath. The 1913 CE says the sabbath was a day on which “all work was forbidden,” and that the synagogue “probably” became a national feature of Hebrew worship “during the Babylonian captivity.” The Pharisees, its article on them says, had become “the most rigid defenders of the Jewish religion and traditions,” and on one occasion when attacked on the sabbath “they refused to defend themselves” (1 Mach. 2:42).",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Sabbath”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Sabbath"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Synagogue”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Synagogue"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Pharisees”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Pharisees"
+          }
+        ],
+        "links": [
+          {
+            "kind": "archaeology",
+            "id": "magdala-stone",
+            "title": "Magdala stone",
+            "path": "archaeology/#disc-magdala-stone"
+          }
+        ]
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 3:1-5",
+        "excerpt": "For, since He had defended the breaking of the sabbath, which they objected to His disciples, by an approved example, now they wish, by watching Him, to calumniate Himself, that they might accuse Him of a transgression, if He cured on the sabbath, of cruelty or of folly, if He refused.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 3:7-12": {
+      "context": {
+        "text": "Jesus withdraws to the sea, and crowds come from Galilee, Judaea, Jerusalem, Idumaea, beyond the Jordan, and about Tyre and Sidon. The 1913 CE describes Idumaea as “the country inhabited by the descendants of Edom,” “situated south of Juda and the Dead Sea.” Tyre was an ancient Phoenician coastal city, called by ancient writers “daughter of Sidon.” Judaea, the CE says, “designates the part of Palestine adjacent to Jerusalem.”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Idumea”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Idumea"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Tyre”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Tyre"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Judea”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Judea"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 3:7-12",
+        "excerpt": "For the strangers followed Him, because they saw the works of His powers, and in order to hear the words of His teaching. But the Jews, induced solely by their opinion of His powers, in a vast multitude come to hear Him, and to beg for His aiding health.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 3:13-19": {
+      "context": {
+        "text": "Jesus goes up a mountain and appoints twelve. The 1913 CE article “Apostles” says: “The Gospels point out how, from the beginning of his ministry, Jesus called to him some Jews, and by a very diligent instruction and formation made them his disciples. After some time, in the Galilean ministry, he selected twelve whom, as Mark (?) and Luke (vi, 13) say, ‘he also named Apostles.’” It quotes Mark 3:14-15 on their office: to be with Him, to be sent to herald, and to have power to heal and cast out demons. The word apostle, it explains, means one sent forth, a delegate.",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Apostles”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Apostles"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 3:13-19",
+        "excerpt": "For it was not a matter of their choice and zeal, but of Divine condescension and grace, that they should be called to the Apostleship. The mount also in which the Lord chose His Apostles, shews the lofty righteousness in which they were to be instructed, and which they were about to preach to men.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 3:20-21": {
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 3:19-21",
+        "excerpt": "And blessed indeed the concourse of the crowd, flocking together, whose anxiety to obtain salvation was so great, that they left not the Author of salvation even an hour free to take food. But Him, whom a crowd of strangers loves to follow, His relations hold in little esteem.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 16:15-18": {
+      "context": {
+        "text": "This lection is taken from the closing verses of Mark. The 1913 CE article “Gospel of Saint Mark” sets out the textual question: “Three conclusions of the Gospel are known: the long conclusion, as in our Bibles, containing verses 9-20, the short one ending with verse 8,” and an intermediate form. It notes that the passage is absent from the two oldest Greek manuscripts, and that Eusebius and St. Jerome report its absence from many Greek manuscripts, while it is present in the great mass of witnesses. The article concludes: “Catholics are not bound to hold that the verses were written by St. Mark. But they are canonical Scripture,” citing the Council of Trent. We report the question and do not decide it.",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Gospel of Saint Mark”, on the ending of the Gospel, 16:9-20",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Gospel_of_Saint_Mark"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “St. Mark”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/St._Mark"
+          }
+        ],
+        "links": []
+      }
+    },
+    "Mark 3:31-35": {
+      "context": {
+        "text": "The 1913 CE article “Brethren of the Lord” lists the passages where “his brethren” appear, including Mark 3:31-32, and says the texts “show beyond a doubt that there existed a real and near kinship between Jesus and His ‘brethren’.” But because the word “in Scriptural, and Semitic use generally, is often loosely extended to all near, or even distant, relatives,” it “furnishes no certain indication of the exact nature of the relationship.” The article records the differing views and states the Catholic position that they were not sons of Mary. We report that the exact relationship has been discussed and do not go beyond the article.",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Brethren of the Lord”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Brethren_of_the_Lord"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 3:31-35",
+        "excerpt": "Being asked therefore by a message to go out, He declines, not as though He refused the dutiful service of His mother, but to shew that He owes more to His Father’s mysteries than to His mother’s feelings. Nor does He rudely despise His brothers, but, preferring His spiritual work to fleshly relationship, He teaches us that religion is the bond of the heart rather than that of the body.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 4:1-20": {
+      "context": {
+        "text": "Jesus teaches again by the sea-side, from a boat. The 1913 CE article “Parables” counts thirty-three parables in the Synoptic Gospels and notes that “the sower with its explanation, introduces” Matthew’s group of parables; “all orthodox writers take the sower as a model both of narrative and interpretation, warranted by the Divine Master Himself.” The Sea of Tiberias article describes the lake as “an irregular oval nearly thirteen miles long.”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Parables”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Parables"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Sea of Tiberias”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Sea_of_Tiberias"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 4:1-20",
+        "excerpt": "But in this exposition of the Lord there is embraced the whole range of those who might hear the words of truth, but are unable to attain to salvation. For there are some to whom no faith, no intellect, nay no opportunity of trying its usefulness, can give a perception of the word which they hear; of whom He says, “And these are by the wayside.”",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 4:21-25": {
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 4:21-25",
+        "excerpt": "That is, if any man have a sense for understanding the word of God, let him not withdraw himself, let him not turn his ear to fables, but let him lend his ear to search those things which truth hath spoken, his hands for fulfilling them, his tongue for preaching them.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 4:26-34": {
+      "context": {
+        "text": "The 1913 CE article “Parables” notes that “Mark has only one [parable] peculiar to himself, the seed growing secretly (4:26),” and that the mustard seed is one of three parables Mark shares with Matthew and Luke.",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Parables”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Parables"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 4:30-34",
+        "excerpt": "Again, the man who sows is by many taken to mean the Saviour Himself, by others, man himself sowing in his own heart.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 4:35-41": {
+      "context": {
+        "text": "The disciples cross the lake by boat when a storm rises. The 1913 CE article “Sea of Tiberias” explains why storms there are sudden: “Storms are alarmingly sudden and frequent. The hot atmosphere of the gorge… sucks down the cool air of the heights through the narrow wadis to the east and west at the north end, and in half an hour the surface of the lake tosses furiously. Half an hour again suffices to restore the lake to a mirror-like calm.”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Sea of Tiberias”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Sea_of_Tiberias"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 4:35-41",
+        "excerpt": "Or else the ship into which He embarked, is taken to mean the tree of His passion, by which the faithful attain to the security of the safe shore.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 5:1-20": {
+      "context": {
+        "text": "They cross to the other side of the sea, and the cured man afterwards proclaims what Jesus did for him in the Decapolis. The 1913 CE article “Gerasa” says that in the Gospel “there is question of the country of the Gerasans, but if this name is to be read instead of Gadarenians or Gergesians, the reference is to another locality, near the Lake of Tiberias,” not the city of Gerasa in Arabia. The CE article on Mark lists “whether Gerasenon or Gergesenon is to be read in v, 1” among the remaining textual problems. The Decapolis, the CE says, was a region “lying to the east and south of the Sea of Galilee,” named from a league of cities formed after Pompey’s conquest. We report the place-name question and do not decide it.",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Gerasa”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Gerasa"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Gospel of Saint Mark”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Gospel_of_Saint_Mark"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Decapolis”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Decapolis"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 5:1-20",
+        "excerpt": "For it is a great torment for a devil to cease to hurt a man, and the more severely he possesses him, the more reluctantly he lets him go.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Luke 2:22-40 or 2:22-32": {
+      "context": {
+        "text": "The 1913 CE article “Candlemas” summarizes the Mosaic law behind this scene: a mother who had borne a son was, after forty days, to “bring to the temple a lamb for a holocaust and a young pigeon or turtle dove for sin”; “if she was not able to offer a lamb, she was to take two turtle doves or two pigeons.” The first-born son was also to be redeemed (Numbers 18:15). The same article says the Jerusalem church already kept “the fortieth day” in the first half of the fourth century, as attested by the pilgrim Egeria — a writing already in Historic Writings. The house is Herod’s Temple (begun 19 B.C.).",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Candlemas”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Candlemas"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Temple of Jerusalem”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Temple_of_Jerusalem"
+          }
+        ],
+        "links": [
+          {
+            "kind": "archaeology",
+            "id": "herodian-stones",
+            "title": "Herodian Temple Mount masonry",
+            "path": "archaeology/#disc-herodian-stones"
+          },
+          {
+            "kind": "archaeology",
+            "id": "trumpeting-place",
+            "title": "“Place of Trumpeting” inscription",
+            "path": "archaeology/#disc-trumpeting-place"
+          },
+          {
+            "kind": "writings",
+            "id": "egeria",
+            "title": "Egeria, Travels (Pilgrimage)",
+            "path": "deep-dive/#dd-egeria"
+          }
+        ]
+      },
+      "father": {
+        "author": "St. Cyril of Alexandria",
+        "work": "Commentary on Luke, Sermon III, on Luke 2:21-24, and Sermon IV, on 2:25-35",
+        "excerpt": "And to-day too we have seen Him obedient to the laws of Moses, or rather we have seen Him Who as God is the Legislator, subject to His own decrees. And the reason of this the most wise Paul teaches us, saying, “When we were babes we were enslaved under the elements of the world; but when the fulness of the time came, God sent forth His Son, born of a woman, born under the law, to redeem them that were under the law.”",
+        "source_url": "https://www.tertullian.org/fathers/cyril_on_luke_01_sermons_01_11.htm",
+        "source_edition": "R. Payne Smith (Oxford, 1859), public domain",
+        "historic_writings_id": null,
+        "historic_writings_note": "Cyril’s Commentary on Luke is not in Historic Writings. Egeria, already in the library, describes the Jerusalem feast of this Gospel but is a pilgrim narrative, not a commentary; she is cross-linked from the context card rather than used as the excerpt."
+      }
+    },
+    "Mark 6:1-6": {
+      "context": {
+        "text": "Jesus comes to His own country. The 1913 CE article “Nazareth” describes that town as the place “where Christ lived until the age of thirty years.” The town “is not mentioned in the Old Testament, nor even in the works of Josephus. Yet, it was not such an insignificant hamlet as is generally believed. We know, first, that it possessed a synagogue.” The Encyclopedia’s synagogue article lists Nazareth among the places where Our Lord taught in the synagogues (Mark 6:2).",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Nazareth”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Nazareth"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Synagogue”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Synagogue"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 6:1-6",
+        "excerpt": "He means by His country, Nazareth, in which He was brought up. But how great the blindness of the Nazarenes! they despise Him, Who by His words and deeds they might know to be the Christ, solely on account of His kindred.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 6:7-13": {
+      "context": {
+        "text": "Jesus sends the Twelve out two by two. The 1913 CE article “Apostles” quotes Mark 6:7-13 among the passages on the mission of the Twelve, whom He had earlier appointed “to be with him and to send them to herald, and to have power to heal the illnesses and to cast out demons” (Mark 3:14-15).",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Apostles”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Apostles"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 6:7-13",
+        "excerpt": "Now our kind and merciful Lord and Master did not grudge His servants and their disciples His own virtues, and as He Himself had healed every sickness and every infirmity, so also He gave the same power to His disciples.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 6:14-29": {
+      "context": {
+        "text": "Herod hears of Jesus and recalls John, whom he had beheaded. The 1913 CE article “Herodias” says she left her husband Herod Philip and “entered into an adulterous union with Herod Antipas, Tetrarch of Galilee,” and that “St. John the Baptist rebuked Antipas for this union and thus aroused the hatred of Herodias, who by the dance of her daughter brought about the death of the prophet.” The article on St. John the Baptist quotes Josephus, who says Herod imprisoned John “in the fortress of Machaerus,” and notes that Josephus gives fear of John’s influence over the people as Herod’s motive; “whatever may have been the chief motive… it is certain that Herodias nourished a bitter hatred against John.”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Herodias”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Herodias"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “St. John the Baptist”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/St._John_the_Baptist"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 6:17-29",
+        "excerpt": "The only men whom we read of, as celebrating their birthdays with festive joys are Herod and Pharaoh, but each, with an evil presage, stained his birthday with blood; Herod, however, with so much the greater wickedness, as he slew the holy and guiltless teacher of truth, and that by the wish, and at the instance of a female dancer.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 6:30-34": {
+      "context": {
+        "text": "The apostles return and Jesus takes them apart to a desert place, but the crowds arrive first. The existing note on the next passage, Mark 6:34-44, gives the 1913 CE’s account of Bethsaida and the debate over whether there were one or two towns of that name; Luke 9:10 is the CE’s warrant for placing the feeding near Bethsaida. This shorter lection ends before the feeding.",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Bethsaida”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Bethsaida"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 6:30-34",
+        "excerpt": "How arose the necessity for giving rest to His disciples, He shews, when He adds, “For there were many coming and going, and they had no leisure so much as to eat;” we may then see how great was the happiness of that time, both from the toil of the teachers, and from the diligence of the learners.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 6:53-56": {
+      "context": {
+        "text": "They cross over and land in the land of Gennesaret. The 1913 CE article “Sea of Tiberias” describes “a triangular plain of marvellous fertility which stretches eastwards for four miles - the Plain of Genesareth,” at the north-west corner of the lake. Its short article “Genesareth” notes that this is also a name given to the lake itself (Luke 5:1).",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Sea of Tiberias”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Sea_of_Tiberias"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Genesareth”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Genesareth"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 6:53-56",
+        "excerpt": "See too how great was the faith of the men of the land of Gennesaret, so that they were not content with the healing of those who were present, but sent to other towns round about, that all might hasten to the Physician; wherefore there follows, “And ran through the whole region round about, and began to carry about in beds those that were sick, where they heard He was.”",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Mark 7:1-13": {
+      "context": {
+        "text": "Pharisees and scribes from Jerusalem question the disciples’ unwashed hands. The 1913 CE article “Scribes” explains their teaching on tradition: “Moses himself had delivered to Israel an oral as well as a written Law,” and “through this conception of an oral law to which all their traditional customs and interpretations, however recent, were referred, the scribes were led into many departures from the spirit of the written Law (Mark, vii, 13).” The Pharisees, the CE says, were devoted to the Law “and to the manifold observances which their numerous traditions had engrafted upon it.”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Scribes”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Scribes"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Pharisees”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Pharisees"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 7:1-13",
+        "excerpt": "The people of the land of Gennesareth, who seemed to be unlearned men, not only come themselves, but also bring their sick to the Lord, that they may but succeed in touching the hem of His garment. But the Pharisees and Scribes, who ought to have been the teachers of the people, run together to the Lord, not to seek for healing, but to move captious questions.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Matthew 6:1-6, 16-18": {
+      "context": {
+        "text": "This is the Gospel of Ash Wednesday. The 1913 CE article “Ash Wednesday” calls it “the Wednesday after Quinquagesima Sunday, which is the first day of the Lenten fast,” and says the name dies cinerum “probably dates from at least the eighth century.” On this day the priest marks each forehead with blessed ashes made from the palms of the previous Palm Sunday. The Encyclopedia’s article “Alms and Almsgiving” lists among the qualities of almsgiving that it should be “secret and humble (Matt., vi, 2).”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Ash Wednesday”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Ash_Wednesday"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Alms and Almsgiving”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Alms_and_Almsgiving"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Lent”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Lent"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. John Chrysostom",
+        "work": "Homilies on Matthew, Homily 19, on Matt. 6:1-2",
+        "excerpt": "And well has He called them hypocrites for the mask was of mercy, but the spirit of cruelty and inhumanity. For they do it, not because they pity their neighbors, but that they themselves may enjoy credit; and this came of the utmost cruelty; while another was perishing with hunger, to be seeking vainglory, and not putting an end to his suffering.",
+        "source_url": "https://www.newadvent.org/fathers/200119.htm",
+        "source_edition": "NPNF first series, vol. 10, public domain (New Advent text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Chrysostom’s Homilies on Matthew are not in Historic Writings."
+      }
+    },
+    "Luke 9:22-25": {
+      "father": {
+        "author": "St. Cyril of Alexandria",
+        "work": "Commentary on Luke, Sermon L, on Luke 9:23-26",
+        "excerpt": "Here, too, we must wonder at the love of Christ the Saviour of us all towards the world; for He not only consented Himself to suffer and bear so great ignominy, humbling Himself even to the cross and death for our sakes, but also rouses His chosen followers to the same excellent desire: even those who were to be the instructors of men every where, and hold the post of commanders-in-chief over the people committed to their care.",
+        "source_url": "https://www.tertullian.org/fathers/cyril_on_luke_05_sermons_47_56.htm",
+        "source_edition": "R. Payne Smith (Oxford, 1859), public domain",
+        "historic_writings_id": null,
+        "historic_writings_note": "Cyril’s Commentary on Luke is not in Historic Writings."
+      }
+    },
+    "Matthew 9:14-15": {
+      "context": {
+        "text": "The disciples of John ask why Jesus’ disciples do not fast. The 1913 CE article “Fast” treats fasting as abstinence from food, an act of temperance. For the Pharisees’ fasting, see the note on Mark 2:18-22.",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Fast”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Fast"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. John Chrysostom",
+        "work": "Homilies on Matthew, Homily 30, on Matt. 9:14-15",
+        "excerpt": "Now His meaning is like this: The present time is of joy and gladness, therefore do not bring in the things which are melancholy. For fasting is a melancholy thing, not in its own nature, but to them that are yet in rather a feeble state; for to those at least that are willing to practise self-command, the observance is exceedingly pleasant and desirable.",
+        "source_url": "https://www.newadvent.org/fathers/200130.htm",
+        "source_edition": "NPNF first series, vol. 10, public domain (New Advent text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Chrysostom’s Homilies on Matthew are not in Historic Writings."
+      }
+    },
+    "Luke 5:27-32": {
+      "context": {
+        "text": "Jesus calls Levi from the receipt of custom and eats in his house with publicans and sinners. This is Luke’s account of the call told in Mark 2:13-17; see that note for the 1913 CE’s description of the publicans as tax-farmers despised by their countrymen, and of Levi or Matthew the publican being chosen as one of the Twelve.",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Publican”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Publican"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “St. Matthew”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/St._Matthew"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Cyril of Alexandria",
+        "work": "Commentary on Luke, on Luke 5:27",
+        "excerpt": "For Levi was a publican, a man insatiable after filthy lucre, of unbridled covetousness, careless of justice in his eagerness after what was not his own; for such was the character of the publicans: yet was he snatched from the very workshop of iniquity, and saved beyond hope, at the call of Christ the Saviour of us all.",
+        "source_url": "https://www.tertullian.org/fathers/cyril_on_luke_02_sermons_12_25.htm",
+        "source_edition": "R. Payne Smith (Oxford, 1859), public domain",
+        "historic_writings_id": null,
+        "historic_writings_note": "Cyril’s Commentary on Luke is not in Historic Writings."
+      }
+    },
+    "Mark 1:12-15": {
+      "context": {
+        "text": "This is the Gospel of the First Sunday of Lent. The 1913 CE article “Temptation of Christ” says that in the first three Gospels “the narrative of Christ’s temptation is placed in immediate connexion with His baptism on the one hand, and with the beginning of His public ministry on the other,” and that they agree “in ascribing the same general place to its occurrence, viz. ‘the desert’, whereby they no doubt mean the Wilderness of Judea, where Jesus would indeed be, as St. Mark says: ‘with beasts’.” The article “Lent” says the word originally meant the spring season and translates the Latin name meaning the “forty days.”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Temptation of Christ”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Temptation_of_Christ"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Lent”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Lent"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Bede the Venerable",
+        "work": "Commentary on Mark, as quoted in the Catena Aurea on Mark, on Mark 1:12-13",
+        "excerpt": "And that no one might doubt, by what spirit he said that Christ was driven into the wilderness, Luke has on purpose premised, that “Jesus being full of the Spirit returned from Jordan, ” and then has added, “and was led by the Spirit into the wilderness;” lest the evil spirit should be thought to have any power over Him, who, being full of the Holy Spirit, departed whither He was willing to go, and did what He was willing to do.",
+        "source_url": "https://www.ccel.org/ccel/aquinas/catena2.html",
+        "source_edition": "St. Thomas Aquinas, Catena Aurea on St. Mark, Oxford translation (J.G.F. and J. Rivington, London, 1842), public domain; excerpt attributed there to Bede, Commentary on Mark (CCEL text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Bede’s Commentary on Mark is not in Historic Writings, and neither is the Catena Aurea on Mark."
+      }
+    },
+    "Matthew 6:7-15": {
+      "context": {
+        "text": "This lection includes the Lord’s Prayer. The 1913 CE article “Synagogue,” describing the daily prayer of the synagogue (the Eighteen Benedictions), remarks: “The Lord’s prayer is made up, in like manner, out of petitions and praises, but in a very unlike and un-Jewish spirit of love of enemies.” The traditional site of the Sermon on the Mount, of which this passage is part, is discussed in the CE article “Mount of Beatitudes.”",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Synagogue”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Synagogue"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Mount of Beatitudes”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Mount_of_Beatitudes"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Prayer”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Prayer"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. John Chrysostom",
+        "work": "Homilies on Matthew, Homily 19, on Matt. 6:9",
+        "excerpt": "See how He straightway stirred up the hearer, and reminded him of all God’s bounty in the beginning. For he who calls God Father, by him both remission of sins, and taking away of punishment, and righteousness, and sanctification, and redemption, and adoption, and inheritance, and brotherhood with the Only-Begotten, and the supply of the Spirit, are acknowledged in this single title.",
+        "source_url": "https://www.newadvent.org/fathers/200119.htm",
+        "source_edition": "NPNF first series, vol. 10, public domain (New Advent text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Chrysostom’s Homilies on Matthew are not in Historic Writings."
+      }
+    },
+    "Luke 11:29-32": {
+      "context": {
+        "text": "The 1913 CE article “Jonas” says Jonah “is mentioned only once in the Old Testament, IV Kings, xiv, 25,” where he is called “the prophet, who was of Geth, which is in Opher,” that is Gath-Hepher in the territory of Zabulon. It notes that Jesus answered those who asked for a sign that none would be given “other than the ‘sign of Jonah the Prophet,’” and quotes the saying that the men of Ninive repented at Jonah’s preaching. The article defends the historical character of the book against modern objections.",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Jonas”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Jonah"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. Cyril of Alexandria",
+        "work": "Commentary on Luke, Sermon LXXXII, on Luke 11:29-36",
+        "excerpt": "But you assigned to Beelzebub works thus honourable and miraculous, and was not ashamed in bringing to perdition others as well as your own self, by means of those very things which ought to have made you possess a steadfast faith in Christ. But He will not grant you another sign, that He may not give holy things unto dogs, nor cast pearls before swine.",
+        "source_url": "https://www.tertullian.org/fathers/cyril_on_luke_08_sermons_81_88.htm",
+        "source_edition": "R. Payne Smith (Oxford, 1859), public domain",
+        "historic_writings_id": null,
+        "historic_writings_note": "Cyril’s Commentary on Luke is not in Historic Writings."
+      }
+    },
+    "Matthew 7:7-12": {
+      "father": {
+        "author": "St. John Chrysostom",
+        "work": "Homilies on Matthew, Homily 23, on Matt. 7:7",
+        "excerpt": "However, not simply to ask did He command us, but with much assiduity and earnestness. For this is the meaning of seek. For so he that seeks, putting all things out of his mind, is taken up with that alone which is sought, and forms no idea of any of the persons present.",
+        "source_url": "https://www.newadvent.org/fathers/200123.htm",
+        "source_edition": "NPNF first series, vol. 10, public domain (New Advent text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Chrysostom’s Homilies on Matthew are not in Historic Writings."
+      }
+    },
+    "Matthew 5:20-26": {
+      "context": {
+        "text": "This passage is part of the Sermon on the Mount. The 1913 CE article “Mount of Beatitudes” says the scene of the discourse “is traditionally located on Karn Hattin (or Kurun Hattîn),” in Galilee within easy distance of Nazareth, Cana, and Mount Tabor, and of Tiberias and the lake to the east. The Encyclopedia’s synagogue article refers Matthew 5:22 (“in danger of the judgment,” “in danger of the council”) to the local synagogue tribunals.",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Mount of Beatitudes”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Mount_of_Beatitudes"
+          },
+          {
+            "title": "Catholic Encyclopedia (1913), “Synagogue”, on the synagogue tribunals and Matt. 5:22",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Synagogue"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. John Chrysostom",
+        "work": "Homilies on Matthew, Homily 16, on Matt. 5:21-22",
+        "excerpt": "Do you see authority in perfection? Do you see a bearing suited to a legislator? Why, which among prophets ever spoke on this wise? Which among righteous men? Which among patriarchs? None; but, Thus says the Lord. But the Son not so.",
+        "source_url": "https://www.newadvent.org/fathers/200116.htm",
+        "source_edition": "NPNF first series, vol. 10, public domain (New Advent text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Chrysostom’s Homilies on Matthew are not in Historic Writings."
+      }
+    },
+    "Matthew 5:43-48": {
+      "context": {
+        "text": "This passage continues the Sermon on the Mount. For the traditional location of that discourse at Karn Hattin in Galilee, see the note on Matthew 5:20-26 (1913 CE, “Mount of Beatitudes”).",
+        "sources": [
+          {
+            "title": "Catholic Encyclopedia (1913), “Mount of Beatitudes”",
+            "url": "https://en.wikisource.org/wiki/Catholic_Encyclopedia_(1913)/Mount_of_Beatitudes"
+          }
+        ],
+        "links": []
+      },
+      "father": {
+        "author": "St. John Chrysostom",
+        "work": "Homilies on Matthew, Homily 18, on Matt. 5:43-44",
+        "excerpt": "See how He has set the highest pinnacle on our good deeds. For this is why He teaches not only to endure a blow, but to offer the right cheek also; not only to add the cloak to the coat, but to travel also two miles with him who compels you to go one; in order that you might receive with all facility that which is much more than these. But what, one may say, is more than these? Not even to count as an enemy him who is doing these things: or rather even somewhat else more than this. For He said not, do not hate, but love; He said not, do not injure, but do good.",
+        "source_url": "https://www.newadvent.org/fathers/200118.htm",
+        "source_edition": "NPNF first series, vol. 10, public domain (New Advent text)",
+        "historic_writings_id": null,
+        "historic_writings_note": "Chrysostom’s Homilies on Matthew are not in Historic Writings."
       }
     }
   }
